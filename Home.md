@@ -1,4 +1,4 @@
-**Willkommen zu unserem SWT-P_SS20_Overcooked Wiki!** <br/>
+# **Willkommen zu unserem SWT-P_SS20_Overcooked Wiki!** <br/>
 
 In unserem Wiki finden Sie alles rund um unser Lernspiel Overcooked.
 
