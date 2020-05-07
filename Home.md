@@ -8,24 +8,11 @@ Wir haben Underconnected programmiert, um euch spielend leicht Chemie beizubring
 Man lernt, wie man aus vielen, kleinen, einzelnen Atomen große Moleküle zusammensetzt.
 Dabei arbeitet Ihr in Teams von 2 oder 4 Leuten zusammen, um die Aufgaben der verschiedenen Level 
 in kürzester Zeit zu bewältigen.
- 
-1. Allgemeine Information über das Projekt.
-2. Detaillierte Erklärung.
-3. Sprintliste.
 
+## Inhaltsverzeichnis
 
-Um sich einen Überblick über den Ablauf der Sprints zu verschaffen klicken Sie hier
-
-Die Spielanleitung für Spieler finden Sie rechts bei Spielanleitung.
-
-## Issues:
-Unter Issues befinden sich die Teilaufgaben, an denen wir arbeiten. Jedes Issue ist im Project erstellt, um einen besseren Überblick über die ganzen Aufgaben zu haben.
-
-### Unter Projects finden Sie drei Sorten von Spalten:
-
-To Do:  
-In Progress: Woran wir gerade arbeiten.
-Done (je nach Sprint): Die erledigten Aufgaben in Jedem Sprint.
+Im Inhaltsverzeichnis rechts finden Sie alle wichtigen Infos rund um unser Spiel.
+Von den Mockups hin, über die Spielanleitung bis zu jedem einzelnen Sprint und dessen Ergebnissen.
 
 ## Organisatorisch:
 Betreuer: Dennis Priefer, Leon Peuling, Juri Helmut <br/>
