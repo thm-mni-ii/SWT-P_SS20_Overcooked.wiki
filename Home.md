@@ -18,8 +18,9 @@ Unter Issues befinden sich die Teilaufgaben, an denen wir arbeiten. Jedes Issue 
 To Do: Die Aufgaben, die wir gerade als Issues haben.
 In Progress: Woran wir gerade arbeiten.
 Done (je nach Sprint): Die erledigten Aufgaben in Jedem Sprint.
+
 ## Organisatorisch:
-Betreuer: Dennis Priefer, Leon Peuling, Juri Helmut
-Kickoff: April 2020
-Programmiersprache: C#
-Framework: Unity Version 2019.3.10f1
+Betreuer: Dennis Priefer, Leon Peuling, Juri Helmut <br/>
+Kickoff: April 2020 <br/>
+Programmiersprache: C# <br/>
+Framework: Unity Version 2019.3.10f1 <br/>
