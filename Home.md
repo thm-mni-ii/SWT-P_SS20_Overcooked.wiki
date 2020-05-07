@@ -1,10 +1,18 @@
 **Willkommen zu unserem SWT-P_SS20_Overcooked Wiki!** <br/>
-Das Wiki beinhaltet alle Informationen, um das Projekt besser zu verstehen und in der Zukunft weiter zu entwickeln oder zu bearbeiten.
-Wir haben das Wiki in drei Bereiche geteilt:
-1. Allgemeine Information übers Projekt.
+
+In unserem Wiki finden Sie alles rund um unser Lernspiel Overcooked.
+
+## Was ist Overcooked?
+
+Wir haben Overcooked programmiert, um euch spielend leicht Chemie beizubringen.
+Man lernt, wie man aus vielen, kleinen, einzelnen Atomen große Moleküle zusammensetzt.
+Dabei arbeitet Ihr in Zweier- oder Viererteams zusammen, um die Aufgaben der verschiedenen Level 
+in kürzester Zeit, zu bewältigen.
+ 
+1. Allgemeine Information über das Projekt.
 2. Detaillierte Erklärung.
 3. Sprintliste.
-Diese befinden sich in der Auflistung rechts. Am Besten fangen Sie mit "Idee des Projektes" an.
+
 
 Um sich einen Überblick über den Ablauf der Sprints zu verschaffen klicken Sie hier
 
@@ -15,7 +23,7 @@ Unter Issues befinden sich die Teilaufgaben, an denen wir arbeiten. Jedes Issue 
 
 ### Unter Projects finden Sie drei Sorten von Spalten:
 
-To Do: Die Aufgaben, die wir gerade als Issues haben.
+To Do:  
 In Progress: Woran wir gerade arbeiten.
 Done (je nach Sprint): Die erledigten Aufgaben in Jedem Sprint.
 
