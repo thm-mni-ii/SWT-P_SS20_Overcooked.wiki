@@ -14,7 +14,7 @@ in kürzester Zeit zu bewältigen.
 Im Inhaltsverzeichnis rechts finden Sie alle wichtigen Infos rund um unser Spiel.
 Von den Mockups hin, über die Spielanleitung bis zu jedem einzelnen Sprint und dessen Ergebnissen.
 
-## Organisatorisch:
+## Organisatorisch
 Betreuer: Dennis Priefer, Leon Peuling, Juri Helmut <br/>
 Kickoff: April 2020 <br/>
 Programmiersprache: C# <br/>
