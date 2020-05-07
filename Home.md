@@ -1,4 +1,4 @@
-**Willkommen zu unserem SWT-P_SS20_Overcooked wiki!** <br/>
+**Willkommen zu unserem SWT-P_SS20_Overcooked Wiki!** <br/>
 Das Wiki beinhaltet alle Informationen, um das Projekt besser zu verstehen und in der Zukunft weiter zu entwickeln oder zu bearbeiten.
 Wir haben das Wiki in drei Bereiche geteilt:
 1. Allgemeine Information übers Projekt.
