@@ -1,10 +1,10 @@
-# **Willkommen zu unserem SWT-P_SS20_Overcooked Wiki!** <br/>
+# **Willkommen zu unserem Wiki zu Underconnected!** <br/>
 
-In unserem Wiki finden Sie alles rund um unser Lernspiel Overcooked.
+In unserem Wiki finden Sie alles rund um unser Lernspiel Underconnected.
 
-## Was ist Overcooked?
+## Was ist Underconnected?
 
-Wir haben Overcooked programmiert, um euch spielend leicht Chemie beizubringen.
+Wir haben Underconnected programmiert, um euch spielend leicht Chemie beizubringen.
 Man lernt, wie man aus vielen, kleinen, einzelnen Atomen große Moleküle zusammensetzt.
 Dabei arbeitet Ihr in Zweier- oder Viererteams zusammen, um die Aufgaben der verschiedenen Level 
 in kürzester Zeit, zu bewältigen.
