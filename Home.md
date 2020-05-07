@@ -6,8 +6,8 @@ In unserem Wiki finden Sie alles rund um unser Lernspiel Underconnected.
 
 Wir haben Underconnected programmiert, um euch spielend leicht Chemie beizubringen.
 Man lernt, wie man aus vielen, kleinen, einzelnen Atomen große Moleküle zusammensetzt.
-Dabei arbeitet Ihr in Zweier- oder Viererteams zusammen, um die Aufgaben der verschiedenen Level 
-in kürzester Zeit, zu bewältigen.
+Dabei arbeitet Ihr in Teams von 2 oder 4 Leuten zusammen, um die Aufgaben der verschiedenen Level 
+in kürzester Zeit zu bewältigen.
  
 1. Allgemeine Information über das Projekt.
 2. Detaillierte Erklärung.
