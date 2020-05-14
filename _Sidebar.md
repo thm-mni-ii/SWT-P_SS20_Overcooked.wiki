@@ -2,6 +2,7 @@
 # Inhalt
 ## Allgemeines
 * [[Mock Ups]] 
+* [[UML-Klassendiagramm]]
 
 ## Sprints
 [[1. Sprint (30. April bis 14. Mai)]] <br/>
