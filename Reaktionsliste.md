@@ -45,6 +45,6 @@
 
 * Harnsäure : C5H4N4O3
 
-## Sponstiges:
+## Sonstiges:
 
 * Zitronensäure + Glycerin = Kunstoff (Objekte: Bunsenbrenner, Reagenzglas(ständer), Pipette, Holzklemme, Spatel)
