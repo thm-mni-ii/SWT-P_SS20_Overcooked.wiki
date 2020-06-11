@@ -6,7 +6,7 @@
 
 * Kohlenstoffdioxid : CO2
 
-* Kochalz (Natriumchlorid) : NaCl
+* Kochsalz (Natriumchlorid) : NaCl
 
 * Methan : CH4
 
