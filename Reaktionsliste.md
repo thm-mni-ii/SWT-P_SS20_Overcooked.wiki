@@ -1,4 +1,4 @@
-## Einfach:
+## Einfach
 
 * Sauerstoff : O2
 
@@ -16,7 +16,7 @@
 
 * Lachgas : N2O
 
-## Mittel:
+## Mittel
 
 * Kohlensäure : H2CO3
 
@@ -35,7 +35,7 @@
 * Milchsäure : C3H6O3
 
 
-## Schwer:
+## Schwer
 
 * Zucker : C12H22O11
 
@@ -45,6 +45,6 @@
 
 * Harnsäure : C5H4N4O3
 
-## Sonstiges:
+## Sonstiges
 
 * Zitronensäure + Glycerin = Kunstoff (Objekte: Bunsenbrenner, Reagenzglas(ständer), Pipette, Holzklemme, Spatel)
