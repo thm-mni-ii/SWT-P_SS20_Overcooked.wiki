@@ -15,4 +15,4 @@
 [[4. Sprint (18. Juni bis 2. Juli)]] <br/>
 [[5. Sprint (2. bis 30. Juli)]] <br/>
 [[6. Sprint (30. Juli bis 13. August)]] <br/>
-[[7. Sprint (13. Juli bis 27. August)]]
+[[7. Sprint (13. bis 27. August)]]
