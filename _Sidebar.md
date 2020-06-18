@@ -6,6 +6,7 @@
 * [[Reaktionsliste]]
 * [[Laborutensilien]]
 * [[Datenbank]]
+* [[GameManager]]
 
 ## Sprints
 [[1. Sprint (30. April bis 14. Mai)]] <br/>
