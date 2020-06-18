@@ -18,4 +18,4 @@ Von den Mockups hin, über die Spielanleitung bis zu jedem einzelnen Sprint und 
 Betreuer: Dennis Priefer, Leon Peuling, Juri Helmut <br/>
 Kickoff: April 2020 <br/>
 Programmiersprache: C# <br/>
-Framework: Unity Version 2019.3.10f1 <br/>
+Framework: Unity Version 2019.3.13f1 <br/>
