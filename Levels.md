@@ -15,5 +15,6 @@
 <img src="https://user-images.githubusercontent.com/63291288/81931439-6b1a6800-95ea-11ea-9ad9-19e27605b8b9.jpg" width="300" alt="Alt-Text" title="Level4" >
 
 ## Level 1
-### GUI
-<img src="https://user-images.githubusercontent.com/63291288/81931439-6b1a6800-95ea-11ea-9ad9-19e27605b8b9.jpg" width="400" alt="Alt-Text" title="Level4" >
+_Prototyp:_
+<img src="
+https://user-images.githubusercontent.com/63291288/84998474-2d13e500-b150-11ea-9ce1-49b2ba5f9450.gif" width="400" alt="Alt-Text" title="Level 1" >
