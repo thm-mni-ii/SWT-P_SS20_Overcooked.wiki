@@ -1,7 +1,7 @@
 [[zurück zur Startseite|Home|]] <br/>
 # Inhalt
 ## Allgemeines
-* [[Mock Ups]] 
+* [[Levels]] 
 * [[UML-Klassendiagramm]]
 * [[Reaktionsliste]]
 * [[Laborutensilien]]
