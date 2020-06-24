@@ -1,3 +1,5 @@
+Hier eine erste Liste möglicher Reaktionen. Im fertigen Spiel sollen mindestens fünf Rezepte integriert sein.
+
 ## Einfach
 
 * Sauerstoff : O2
