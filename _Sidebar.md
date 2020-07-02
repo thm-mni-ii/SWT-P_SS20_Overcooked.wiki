@@ -5,7 +5,7 @@
 DAS SIND VORAUSSETZUNGEN -->
 # Inhalt
 ## Allgemeines
-* [[UML-Klassendiagramm]]
+* [[UML-Diagramm]]
 * [[Reaktionsliste]]
 * [[Datenbank]]
 * [[GameManager]]
