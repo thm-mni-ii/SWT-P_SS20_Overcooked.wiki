@@ -11,6 +11,7 @@ DAS SIND VORAUSSETZUNGEN -->
 * [[GameManager]]
 * [[Levels]]
 * [[Laborutensilien]]
+* [[Punktesystem]]
 
 ### Geplantes
 * [[Frameworkanbindung]]
