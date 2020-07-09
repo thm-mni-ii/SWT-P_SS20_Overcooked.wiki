@@ -4,15 +4,15 @@ Hier eine erste Liste möglicher Reaktionen. Im fertigen Spiel sollen mindestens
 
 * Sauerstoff : O2
 
-* Wasser : H2O
+* **Wasser : H2O**
 
-* Kohlenstoffdioxid : CO2
+* **Kohlenstoffdioxid : CO2**
 
 * Kochsalz (Natriumchlorid) : NaCl
 
 * Methan : CH4
 
-* Methanol : CH40
+* **Methanol : CH40**
 
 * Salzsäure : HCl
 
@@ -24,18 +24,17 @@ Hier eine erste Liste möglicher Reaktionen. Im fertigen Spiel sollen mindestens
 
 * Schwefelsäure : H2SO4
 
-* Ethan : C2H6
+* **Ethan : C2H6**
 
 * Ethanol : C2H6O
 
-* Essigsäure (Ethansäure)  : C2H4O2
+* **Essigsäure (Ethansäure)  : C2H4O2**
 
 * Eisenoxid : Fe2O3
 
 * Propan : C3H8
 
 * Milchsäure : C3H6O3
-
 
 ## Schwer
 
@@ -45,7 +44,7 @@ Hier eine erste Liste möglicher Reaktionen. Im fertigen Spiel sollen mindestens
 
 * Citronensäure : C6H8O7
 
-* Harnsäure : C5H4N4O3
+* **Harnsäure : C5H4N4O3**
 
 ## Sonstiges
 
