@@ -24,9 +24,9 @@ Hier eine erste Liste möglicher Reaktionen. Im fertigen Spiel sollen mindestens
 
 * Schwefelsäure : H2SO4
 
-* **Ethan : C2H6**
+* Ethan : C2H6
 
-* Ethanol : C2H6O
+* **Ethanol : C2H6O**
 
 * **Essigsäure (Ethansäure)  : C2H4O2**
 
