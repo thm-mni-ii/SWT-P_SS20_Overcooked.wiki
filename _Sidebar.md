@@ -1,4 +1,4 @@
-[[zurück zur Startseite|Home|]] <br/>
+[[zurück zur Startseite|Home]] <br/>
 <!-- Probleme nennen!! -->
 <!-- 3. XML-Dokumentation-Standards von C#. Eine HTML-Dokumentation soll generiert werden und zählt zur Abgabe. AUF ENGLISCH -->
 <!-- 7. zu jede Klasse eine Testklasse erstellen 
