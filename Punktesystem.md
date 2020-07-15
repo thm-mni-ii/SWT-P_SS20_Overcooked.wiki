@@ -1,5 +1,4 @@
-_bisher noch keins_
+_Bisher haben wir noch keins bzw. alle richtig abglieferten Rezepte bringen 50 Punkte_ 
 
-Wenn der Timer abgelaufen ist, werden die Punkte wie folgt angezeigt: <br/>
-![Erste Version des Scoreboards](https://user-images.githubusercontent.com/63291288/86926586-8b6e2b00-c132-11ea-9297-e04bdf440a87.png) <br/>
-_Das ist die erste Version davon_
+Wenn der Timer abgelaufen ist, zeigen wir folgendes Scoreboard (gilt für alle Spieler): <br/>
+<img src="https://user-images.githubusercontent.com/63291288/87606627-be4c8c00-c6fb-11ea-88bd-d15fe153805b.png" width="800" alt="Scoreboard" title="Scoreboard">
