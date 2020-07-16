@@ -9,7 +9,7 @@ DAS SIND VORAUSSETZUNGEN -->
 * [[Reaktionsliste]]
 * [[Datenbank]]
 * [[GameManager]]
-* [[Levels]]
+* [[Level]]
 * [[Laborutensilien]]
 * [[Punktesystem]]
 
