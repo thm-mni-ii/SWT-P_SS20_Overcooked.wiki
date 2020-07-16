@@ -26,5 +26,4 @@ DAS SIND VORAUSSETZUNGEN -->
 [[5. Sprint (2. Juli bis 16. Juli)]] <br/>
 [[6. Sprint (16. Juli bis 13. August)]] <br/>
 [[7. Sprint (13. bis 27. August)]] <br/>
-[[7. Sprint (27. Aug bis 10. Sept)]] <br/>
-[[7. Sprint (10. bis 24. September)]]
+[[8. Sprint (27. Aug bis 10. Sep)]]
