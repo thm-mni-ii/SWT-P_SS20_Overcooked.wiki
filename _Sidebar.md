@@ -25,4 +25,6 @@ DAS SIND VORAUSSETZUNGEN -->
 [[4. Sprint (18. Juni bis 2. Juli)]] <br/> <!-- Sprint Reviews-->
 [[5. Sprint (2. Juli bis 16. Juli)]] <br/>
 [[6. Sprint (16. Juli bis 13. August)]] <br/>
-[[7. Sprint (13. bis 27. August)]]
+[[7. Sprint (13. bis 27. August)]] <br/>
+[[7. Sprint (27. August bis 10. September)]] <br/>
+[[7. Sprint (10. bis 24. September)]]
