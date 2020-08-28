@@ -1,4 +1,4 @@
-Wir benutzen das [neue Input System vom Package Manager](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.0/manual/index.html) mit der Version _1.0.0-preview.7_. Die Einbindung der einzelnen Aktionen ist hier auf jeden Fall einfacher (siehe Bild unten). Allerdings gibt es noch einige Bugs, da dies noch eine frühe Version des Input Systems ist. </br> 
+Wir benutzen das [neue Input System vom Package Manager](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.0/manual/index.html) mit der Version _1.0.0-preview.7_. Das Einbinden der einzelnen Aktionen mit dem neuen Inputsystem ist recht einfach gestrickt und übersichtlich (siehe Bild unten). Allerdings gibt es noch einige Bugs, da dies noch eine sehr frühe Version des Input Systems ist. </br> 
 
 <img src="https://user-images.githubusercontent.com/63291288/91614140-44a5f000-e981-11ea-9847-a2a7ff537f52.png" width="500" alt="Alt-Text" title="New Input System" >
 
