@@ -3,13 +3,13 @@
 ## Gameplay
 * [[Spielanleitung]]
 * [[Level]]
-* [[Reaktionsliste]]
 * [[Laborutensilien]]
+* [[Reaktionsliste]]
+* [[Punktesystem]]
 
 ## Technisches
 * [[Datenbank]]
 * [[GameManager]]
-* [[Punktesystem]]
 * [[Input System]]
 * [[Frameworkanbindung]]
 
