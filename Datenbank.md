@@ -5,5 +5,5 @@ Allerdings haben wir diese Idee wieder verworfen, da die Level ein bestimmtes La
 
 ## Ergebnis
 Unser Eintrag in der Datenbank sieht nun so aus:
-<img src=https://user-images.githubusercontent.com/63291288/91636421-a194bb00-ea00-11ea-95cd-8008cb27ea7a.PNG) width="400" alt="Alt-Text" title="Datenbankeintrag"><br />
+<img src="https://user-images.githubusercontent.com/63291288/91636421-a194bb00-ea00-11ea-95cd-8008cb27ea7a.PNG") width="400" alt="Alt-Text" title="Datenbankeintrag"><br />
 Dieser Aufbau entspricht der Erstellung eines Minispiels im _[Unity Framework 3.0](https://youtu.be/U71ITH78-GU)_. Da man in Underconnected immer zusammen spielt, kann man keine Karten als Wetteinsatz setzen. Eine Levelauswahl gibt es bisher auch nicht, weil man diese Schritt für Schritt schaffen soll.
