@@ -10,7 +10,7 @@
 ## Technisches
 * [[Datenbank]]
 * [[Mirror]]
-* [[GameManager]]
+* [[UIManager]]
 * [[Input System]]
 * [[Frameworkanbindung]]
 
