@@ -1,4 +1,5 @@
 ## Mock Ups
+Hier unsere ersten Skizzen der Level und der GUI.
 ### GUI
 <img src="https://user-images.githubusercontent.com/63291288/81294224-defac480-906e-11ea-85ef-821391491f66.jpg" width="300" alt="Alt-Text" title="GUI" >
 
