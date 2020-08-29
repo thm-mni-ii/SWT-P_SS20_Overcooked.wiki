@@ -1,11 +1,11 @@
-Geplant war, dass wir das [neue Input System vom Package Manager](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.0/manual/index.html) mit der Version _1.0.0-preview.7_ benutzen. Allerdings gibt es noch einige Bugs, da dies noch eine sehr frühe Version des Input Systems ist. Da nicht alles reibungslos funktioniert hat, haben wir das alte Input System noch drin gelassen.
+Geplant war, dass wir das [neue Input System vom Package Manager](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.0/manual/index.html) mit der Version _1.0.0-preview.7_ benutzen. Allerdings gibt es noch einige Bugs, da dies noch eine sehr frühe Version des Input Systems ist. Da nicht alles reibungslos funktioniert hat, benutzen wir daher leider noch das alte Input System. Dieses kann man sich auch in unserem Branch 79 ... genauer anschauen.
 
 ## Funktionsweise
-Das Einbinden der einzelnen Aktionen mit dem neuen Inputsystem ist recht einfach gestrickt und übersichtlich. Man erstellt eine _Action Ma_p und kann dazu verschiedene _Actions_ hinzufügen. Diesen kann man dann eine _Binding_ geben. Zudem gibt es verschiedene _Control Schemes_: bei uns einmal für das Keyboard und ein anderes für das Gamepad. </br> 
+Das Einbinden der einzelnen Aktionen mit dem neuen Inputsystem ist recht einfach gestrickt und übersichtlich. Man erstellt eine _Action Ma_p und kann dazu verschiedene _Actions_ hinzufügen. Dieser kann man dann mehrere _Binding_'s geben. Zudem gibt es verschiedene _Control Schemes_: in unserem Fall einmal für das Keyboard und ein anderes für das Gamepad. </br> 
 
 <img src="https://user-images.githubusercontent.com/63291288/91614140-44a5f000-e981-11ea-9847-a2a7ff537f52.png" width="500" alt="Alt-Text" title="New Input System" ></br> 
 
-Hat man ein _Input Actions_ erstellt, generiert Unity eine c#-Datei mit viel JSON-Code. In dieser sind dann Interfaces der zuvor erstellten _Actions_, also bei uns _OnMovement_ und _OnInteraction_. Diese Methoden kann man dann in anderen Skripten verwenden.
+Hat man ein _Input Actions_ erstellt, generiert Unity eine c#-Datei mit viel JSON-Code. In dieser sind dann Interfaces der zuvor erstellten _Actions_, also bei uns _OnMovement_ und _OnInteraction_. Diese Methoden sind in anderen Skripten zu verwenden.
 
 ## Probleme
 Es gibt einige Sachen, die in der jetzigen Version nicht funktionieren (bzw. bei uns nicht funktioniert haben):
