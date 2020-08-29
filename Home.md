@@ -12,7 +12,7 @@ in kürzester Zeit zu bewältigen.
 ## Inhaltsverzeichnis
 
 Im Inhaltsverzeichnis rechts finden Sie alle wichtigen Infos rund um unser Spiel.
-Von den Mockups hin, über die Spielanleitung bis zu jedem einzelnen Sprint und dessen Ergebnissen.
+Vom Gameplay, über die technischen Sachen bis zu jedem einzelnen Sprint und dessen Ergebnissen.
 
 ## Organisatorisch
 Betreuer: Dennis Priefer, Leon Peuling, Juri Helmut <br/>
