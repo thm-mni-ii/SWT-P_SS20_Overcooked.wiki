@@ -9,6 +9,7 @@
 
 ## Technisches
 * [[Datenbank]]
+* [[Mirror]]
 * [[GameManager]]
 * [[Input System]]
 * [[Frameworkanbindung]]
