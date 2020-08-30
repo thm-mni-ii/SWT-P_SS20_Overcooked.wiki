@@ -12,7 +12,6 @@
 * [[Mirror]]
 * [[UIManager]]
 * [[Input System]]
-* [[Frameworkanbindung]]
 * [[Rezepterstellung]]
 * [[GameManager]]
 
