@@ -10,7 +10,8 @@
 Das war unsere Liste möglicher Reaktionen. Im fertigen Spiel sollen mindestens fünf Rezepte integriert sein. Die sechs **fett** markierten haben wir übernommen.
 
 ### Einfach
-* Sauerstoff : O2
+* **Wasserstoff : H2**
+* **Sauerstoff : O2**
 * **Wasser : H2O**
 * **Kohlenstoffmonoxid : CO**
 * **Kohlenstoffdioxid : CO2**
