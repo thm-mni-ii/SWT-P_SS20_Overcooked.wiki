@@ -17,7 +17,7 @@ Das war unsere Liste möglicher Reaktionen. Im fertigen Spiel sollen mindestens 
 * **Kohlenstoffdioxid : CO2**
 * Kochsalz (Natriumchlorid) : NaCl
 * Methan : CH4
-* **Methanol : CH40**
+* **Methanol : CH4O**
 * Salzsäure : HCl
 * Lachgas : N2O
 
