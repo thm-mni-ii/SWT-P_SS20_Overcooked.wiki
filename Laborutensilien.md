@@ -26,10 +26,6 @@ Dieses Gerät wird benutzt um Wasser in H2 und O aufzuteilen. Dieser Prozess wir
 
 <img width="229" alt="Elektrolyse-Gerät" src="https://user-images.githubusercontent.com/63615714/91635513-65119100-e9f9-11ea-9490-8147c33b9a3d.PNG">
 
-### Wasserstoffgenerator
-
-<img width="92" alt="Wasserstoffgenerator" src="https://user-images.githubusercontent.com/63615714/91635528-870b1380-e9f9-11ea-894a-85efcdc898ba.PNG">
-
 ### Ethanolgerät
 
 Für Ethanol wird (C2H6O) muss auch erst H2 im Multitool erstellt werden
