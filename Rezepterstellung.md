@@ -1,4 +1,4 @@
-# Tutorialvideo
+## Tutorialvideo
 
 Das folgende Tutorial zeigt das Erstellen und Hinzufügen eines Rezeptes für ein beliebiges Level und Equipment.
 
