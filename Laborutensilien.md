@@ -8,10 +8,6 @@ Mit dem Multitool lässt sich H2 und O2 herstellen.
 
 <img src="https://user-images.githubusercontent.com/63291288/86256422-99fb9600-bbb8-11ea-849c-c0b64af5780d.png" width="200" alt="Alt-Text" title="Multitool" ><br />
 
-### Destilationsgerät
-
-<img width="170" alt="Destillationsgerät" src="https://user-images.githubusercontent.com/63615714/91635448-e9174900-e9f8-11ea-9db2-397b56ba76aa.PNG">
-
 ### Bunsenbrenner
 
 Mit dem Bunsenbrenner lässt sich CO und CO2 herstellen. Für CO2 braucht man beispielsweise ein O2, welches mit dem Multitool hergestellt wird.
@@ -34,7 +30,15 @@ Dieses Gerät wird benutzt um Wasser in H2 und O aufzuteilen. Dieser Prozess wir
 
 <img width="92" alt="Wasserstoffgenerator" src="https://user-images.githubusercontent.com/63615714/91635528-870b1380-e9f9-11ea-894a-85efcdc898ba.PNG">
 
+### Ethanolgerät
+
+Für Ethanol wird (C2H6O) muss auch erst H2 im Multitool erstellt werden
+
+<img width="170" alt="Destillationsgerät" src="https://user-images.githubusercontent.com/63615714/91635448-e9174900-e9f8-11ea-9db2-397b56ba76aa.PNG">
+
 ### Methanolgerät
+
+Hier wird Methanol (CH4O) erzeugt, dafür ist auch H2 nötig.
 
 <img width="115" alt="Methanolgerät" src="https://user-images.githubusercontent.com/63615714/91666914-194a0f00-eb01-11ea-9c4a-83ad9d7d1944.PNG">
 
