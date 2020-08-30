@@ -34,6 +34,10 @@ Dieses Gerät wird benutzt um Wasser in H2 und O aufzuteilen. Dieser Prozess wir
 
 <img width="92" alt="Wasserstoffgenerator" src="https://user-images.githubusercontent.com/63615714/91635528-870b1380-e9f9-11ea-894a-85efcdc898ba.PNG">
 
+### Methanolgerät
+
+<img width="115" alt="Methanolgerät" src="https://user-images.githubusercontent.com/63615714/91666914-194a0f00-eb01-11ea-9c4a-83ad9d7d1944.PNG">
+
 ### Urinsäuregerät
 
 Dieses Gerät wird für die bis dato größte Reaktion benutzt, nämlich Urinsäure (C5H4N4O3).
