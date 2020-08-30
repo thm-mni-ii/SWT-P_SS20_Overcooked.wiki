@@ -14,6 +14,7 @@
 * [[Input System]]
 * [[Frameworkanbindung]]
 * [[Rezepterstellung]]
+* [[GameManager]]
 
 ## Entwicklung
 * [[Use-Case-Diagramm]]
