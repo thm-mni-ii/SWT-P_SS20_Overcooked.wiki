@@ -1,7 +1,7 @@
 
 ## LevelUI und TutorialUI
 
-Die LevelUI zeigt den Timer, die DemandQueue(die eingeflogenen Rezepte) und den Score.
+Das LevelUI zeigt den Timer, die DemandQueue(die geforderten Rezepte) und den Score.
 
 Das TutorialUI startet automatisch mit Level 0 und gibt dir Hilfestellung zum Spiel.
 
@@ -9,7 +9,7 @@ Das TutorialUI startet automatisch mit Level 0 und gibt dir Hilfestellung zum Sp
 
 ## LevelFinishedUI
 
-Die LevelFinishedUI wird nach Ablauf der Zeit immer aufgerufen und zeigt die Punkte, abgelieferte Rezepte ect. an.
+Die LevelFinishedUI wird nach Ablauf der Zeit immer aufgerufen und zeigt die Punkte, die abgelieferte Rezepte etc. an.
 
 <img width="733" alt="LevelFinishedUI" src="https://user-images.githubusercontent.com/63615714/91665030-1fd18a00-eaf3-11ea-8b9e-04ee3ae7dcef.PNG">
 
