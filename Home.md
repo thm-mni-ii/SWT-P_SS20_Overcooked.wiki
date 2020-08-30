@@ -23,4 +23,4 @@ Verwendete Technologien:
 * Mirror
 
 ## Dokumentation
-irgendwo einbinden/ draufhinweisen
+Eine vollständige Dokumentation findet sich [hier](https://thm-mni-ii.github.io/SWT-P_SS20_Overcooked/).
