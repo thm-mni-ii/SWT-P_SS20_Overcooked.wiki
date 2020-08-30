@@ -11,7 +11,7 @@ Hier unsere ersten Skizzen der Level und der GUI.
 <img src="https://user-images.githubusercontent.com/63291288/81294219-ddc99780-906e-11ea-8efd-2ac5449e390e.jpg" width="300" alt="Alt-Text" title="Level 3" >
 <img src="https://user-images.githubusercontent.com/63291288/81931439-6b1a6800-95ea-11ea-9ad9-19e27605b8b9.jpg" width="300" alt="Alt-Text" title="Level 4" >
 
-## Level 0
+## Level 0 bzw Tutorial-Level
 
 <img width="734" alt="Level 0" src="https://user-images.githubusercontent.com/63615714/91665769-5bbb1e00-eaf8-11ea-8b0f-fe8e5e483920.PNG">
 
