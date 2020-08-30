@@ -12,6 +12,7 @@ Das war unsere Liste möglicher Reaktionen. Im fertigen Spiel sollen mindestens 
 ### Einfach
 * Sauerstoff : O2
 * **Wasser : H2O**
+* **Kohlenstoffmonoxid : CO**
 * **Kohlenstoffdioxid : CO2**
 * Kochsalz (Natriumchlorid) : NaCl
 * Methan : CH4
