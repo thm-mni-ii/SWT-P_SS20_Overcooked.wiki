@@ -6,5 +6,5 @@ Das Spiel soll in Zukunft als ein Modul innerhalb des [Frameworks](https://githu
 
 ## Ergebnis
 Unser Eintrag in der Datenbank sieht nun so aus:<br />
-<img src="https://user-images.githubusercontent.com/63291288/91636421-a194bb00-ea00-11ea-95cd-8008cb27ea7a.PNG" width="350" alt="Alt-Text" title="Datenbankeintrag"><br />
+<img src="https://user-images.githubusercontent.com/63291288/91676006-aa8ba680-eb3e-11ea-9300-deb4d6c23fbb.png" width="350" alt="Alt-Text" title="Datenbankeintrag"><br />
 Dieser Aufbau entspricht der Erstellung eines Minispiels im _[Unity Framework 3.0](https://youtu.be/U71ITH78-GU)_. Da man Underconnected nicht gegeneinander spielen kann, gibt es auch keine Möglichkeit, Karten als Wetteinsatz einzusetzen. Eine Levelauswahl gibt es bisher auch nicht, weil man diese Schritt für Schritt schaffen soll.
