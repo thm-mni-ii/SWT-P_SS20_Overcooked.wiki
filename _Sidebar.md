@@ -9,10 +9,10 @@
 
 ## Technisches
 * [[Datenbank]]
-* [[UIManager]]
-* [[Input System]]
-* [[Rezepterstellung]]
 * [[GameManager]]
+* [[UIManager]]
+* [[Rezepterstellung]]
+* [[Input System]]
 
 ## Entwicklung
 * [[Use-Case-Diagramm]]
