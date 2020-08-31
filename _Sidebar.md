@@ -10,6 +10,7 @@
 ## Technisches
 * [[Datenbank]]
 * [[GameManager]]
+* [[NetworkManager|Network Manager]]
 * [[UIManager]]
 * [[Rezepterstellung]]
 * [[Input System]]
