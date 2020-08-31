@@ -3,5 +3,4 @@
 Das Spielprinzip ist an das von _Ghost Town Games_ entwickelte Spiel _Overcooked_ angelehnt. Bis zu vier Spieler steuern Chemiker in verschiedensten Laboren, um schnell unter Einhaltung eines Zeitlimits bestimmte Moleküle herzustellen. Die dazu benötigten Elemente liegen in den **_weißen_** Boxen. Diese werden dann als Kugeln herumgetragen und in die [[Laborgeräte|Laborutensilien]] gesteckt. Wenn man ein gefordertes Molekül fertig hat, muss dieses zum Ablagetisch. Dafür bekommt man dann Punkte. Je schneller desto mehr gibt es. Nicht (rechtzeitig) abgegebene Moleküle geben Minuspunkte. <!-- Link zum Punktesystem?--> Am Ende kann man dann noch bis zu drei Sternen verdienen: einen für 100, zwei für 200 und 3 für 300.
 
 ## Steuerung
-Gesteuert wird die Spielfigur mit _W_, _A_, _S_ und _D_ bzw. mit dem linken Stick des Gamepads.<br/>
-Interagiert wird mit _E_ oder dem _South Button_ auf dem Gamepad (der entspricht dem _A_ Button auf dem X-Box- und er _X_-Taste am Playstation-Controller).
+Gesteuert wird die Spielfigur mit _W_, _A_, _S_ und _D_. Interagiert wird mit _E_.
