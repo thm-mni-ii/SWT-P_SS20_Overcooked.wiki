@@ -6,7 +6,7 @@ Jedem Spieler wird (wie oben beschrieben) eine PlayerConnection zugeordnet. Dies
 
 ## Synchronisieren von Leveln
 ### Bereits verbundene Clients
-Ebenso ist er auch dafür verantwortlich, das gespielte Level mit den Clients zu synchronisieren. Dazu wird allen verbunden Clients eine Nachricht gesendet, dass diese ein vom Server vorgegebenes Level laden sollen. Nachdem ein Client das Level geladen hat, sendet er dem Server eine Bestätigung. Sobald der Server eine Bestätigung von allen Clients erhalten hat, wird das Level schließlich auch auf dem Server geladen und mit den Clients synchronisisert.
+Ebenso ist er auch dafür verantwortlich, das gespielte Level mit den Clients zu synchronisieren. Dazu wird allen verbunden Clients eine Nachricht gesendet, dass diese ein vom Server vorgegebenes Level laden sollen. Nachdem ein Client das Level geladen hat, sendet er dem Server eine Bestätigung. Sobald der Server eine Bestätigung von allen Clients erhalten hat, wird das Level schließlich auch auf dem Server geladen und mit den Clients synchronisiert.
 
 ### Neue Clients
 Clients, welche sich während einem laufenden Spiel verbinden, erhalten eine Nachricht (_ServerStateMessage_), welche ihnen mitteilt, welches Level gerade auf dem Server aktiv ist und auch auf dem Client geladen werden soll. Nach dem Laden wird der Client auf "Ready" gesetzt und erhält alle Änderungen am geladenen Level, die auf dem Server bisher stattgefunden haben.
