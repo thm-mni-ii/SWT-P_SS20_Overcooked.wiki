@@ -9,7 +9,6 @@
 
 ## Technisches
 * [[Datenbank]]
-* [[Mirror]]
 * [[UIManager]]
 * [[Input System]]
 * [[Rezepterstellung]]
