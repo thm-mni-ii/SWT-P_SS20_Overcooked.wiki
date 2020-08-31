@@ -7,7 +7,7 @@
 -->
 
 ## Auswahlliste
-Das war unsere Liste möglicher Reaktionen. Im fertigen Spiel sollen mindestens fünf Rezepte integriert sein. Die **fett** markierten haben wir übernommen.
+Im fertigen Spiel sollen mindestens fünf Rezepte integriert sein. In der folgenden Liste sind Reaktionen, die wir rausgesucht haben. Die **fett** markierten haben wir übernommen.
 
 ### Einfach
 * **Diwasserstoff : H2**
