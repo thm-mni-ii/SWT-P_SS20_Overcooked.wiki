@@ -39,6 +39,3 @@ Im fertigen Spiel sollen mindestens fünf Rezepte integriert sein. In der folgen
 
 ### Sonstiges
 * Zitronensäure + Glycerin = Kunstoff (Objekte: Bunsenbrenner, Reagenzglas(ständer), Pipette, Holzklemme, Spatel)
-
-## Übersicht
-<!-- Hier soll stehen wie die Reaktionen hergestellt werden(?) -->
