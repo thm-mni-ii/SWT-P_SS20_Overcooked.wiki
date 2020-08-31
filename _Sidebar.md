@@ -12,7 +12,7 @@
 * [[GameManager]]
 * [[NetworkManager|Network Manager]]
 * [[UIManager]]
-* [[Rezepterstellung]]
+* [[Tutorial Rezepterstellung|Rezepterstellung]]
 * [[Input System]]
 
 ## Entwicklung
