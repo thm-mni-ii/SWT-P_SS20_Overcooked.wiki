@@ -1,7 +1,7 @@
 ## Spielprinzip
 Das Spielprinzip ist an das von _Ghost Town Games_ entwickelte Spiel _Overcooked_ angelehnt. Bis zu vier Spieler steuern Chemiker in verschiedenen Laboren. Das Ziel des Spieles ist es, möglichst schnell möglichst viele geforderte chemische Verbindungen in einer festgelegten Zeit herzustellen. Die dazu benötigten Elemente befinden sich in entsprechenden Boxen. Diesen Boxen entnimmt man die Elemente und trägt sie in vereinfachter Kugelform zu den passenden [[Laborgeräten|Laborutensilien]].  
 Wenn eine Verbindung fertig "gebaut" wurde, wird diese danach entweder noch weiterverarbeitet oder zum Abgabetisch getragen und dort abgeben. Dies ist allerdings nur möglich, wenn diese chemische Verbindung auch gerade in der DemandQueue (Forderungswarteschlange) gefordert wird. Ansonsten kann man die Verbindung da nur ablegen. Wenn es allerdings gefordert wird, gibt es dafür Punkte - abhängig von der Komplexität der hergestellten Verbindung und der Zeit, die man zur Herstellung gebraucht hat. Wenn man schnell war bei der Herstellung, kann man auch Bonuspunkte bekommen. Nicht (rechtzeitig) abgegebene Moleküle geben Minuspunkte. Mehr zu der Punkteverteilung gibt es [[hier|Punktesystem]].  
-Zum Schluss bekommt man noch eine Bewertung von 0 bis zu 3 Sternen, je nachdem wie gut oder schlechte man sich in dem Level geschlagen hat. 
+Zum Schluss bekommt man noch eine Bewertung von 0 bis zu 3 Sternen, je nachdem wie man sich angestellt hat. 
 
 ## Steuerung
 Gesteuert wird die Spielfigur mit _W_, _A_, _S_ und _D_. Interagiert wird mit _E_.
